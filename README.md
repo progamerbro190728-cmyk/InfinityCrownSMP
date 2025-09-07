@@ -1,0 +1,2 @@
+# InfinityCrownSMP
+Sunucu
